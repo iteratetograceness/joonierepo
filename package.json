@@ -11,8 +11,8 @@
 	"dependencies": {
 		"@mdx-js/loader": "^3.1.0",
 		"@mdx-js/react": "^3.1.0",
-		"@next/mdx": "^16.4.3",
-		"@tailwindcss/postcss": "^4.1.7",
+		"@next/mdx": "^16.4.6",
+		"@tailwindcss/postcss": "^4.3.5",
 		"@types/mdx": "^2.0.13",
 		"@types/node": "22.15.19",
 		"@types/react": "^19.2.0",
@@ -21,17 +21,17 @@
 		"babel-plugin-react-compiler": "19.1.0-rc.3",
 		"clsx": "^2.1.1",
 		"motion": "^12.12.1",
-		"next": "16.4.3",
+		"next": "16.4.6",
 		"postcss": "^8.5.28",
 		"react": "19.2.1",
 		"react-dom": "19.2.1",
 		"remark-gfm": "^4.0.1",
 		"tailwind-merge": "^3.3.0",
-		"tailwindcss": "^4.1.7",
+		"tailwindcss": "^4.3.5",
 		"typescript": "5.8.3"
 	},
 	"devDependencies": {
-		"@next/eslint-plugin-next": "16.4.3",
+		"@next/eslint-plugin-next": "16.4.6",
 		"eslint": "9.27.0",
 		"eslint-config-prettier": "^10.1.5",
 		"eslint-plugin-react": "^7.37.5",
@@ -41,10 +41,9 @@
 		"typescript-eslint": "^8.64.0"
 	},
 	"pnpm": {
-		"comment": "Overrides pin vulnerable transitive (mostly build-time) deps to patched versions, scoped per major where a cross-major jump would break a consumer. Exception: minimatch is forced to 11 everywhere (GHSA-g3hv-75wg-m249 has no 3.x/10.x fix). eslint core, eslintrc and config-array only use the Minimatch class, which v11 keeps; eslint-plugin-react calls the module as a function in no-danger, no-unstable-nested-components, jsx-pascal-case, forbid-component-props and jsx-handler-names, so those rules would throw if enabled (none are in the recommended config used here).",
+		"comment": "Overrides pin vulnerable transitive (mostly build-time) deps to patched versions, scoped per major where a cross-major jump would break a consumer. Exception: minimatch is forced to 11.0.8+ everywhere (GHSA-g3hv-75wg-m249, GHSA-c859-jr93-m5j4 have no 3.x/10.x fix). eslint core, eslintrc and config-array only use the Minimatch class, which v11 keeps; eslint-plugin-react calls the module as a function in no-danger, no-unstable-nested-components, jsx-pascal-case, forbid-component-props and jsx-handler-names, so those rules would throw if enabled (none are in the recommended config used here).",
 		"overrides": {
-			"tar@>=7 <7.5.21": "^7.5.21",
-			"minimatch@<11.0.1": "^11.0.1",
+			"minimatch@<11.0.8": "^11.0.8",
 			"picomatch@<2.3.2": "^2.3.2",
 			"js-yaml@>=4 <4.3.2": "^4.3.2",
 			"yaml@<2.8.3": "^2.8.3",
@@ -60,7 +59,8 @@
 			"mdast-util-to-hast@<13.2.1": "^13.2.1",
 			"@eslint/plugin-kit@<0.3.4": "^0.3.4",
 			"source-map-js@>=1 <1.2.2": "^1.2.2",
-			"sharp@<0.35.5": "^0.35.5"
+			"sharp@<0.35.5": "^0.35.5",
+			"cross-spawn@>=7 <7.1.0": "^7.1.0"
 		}
 	},
 	"lint-staged": {
